@@ -71,9 +71,9 @@ I'm a **Full-stack Software Engineer & AI Engineer** based in **Borama, Somalila
 <img height="180" src="https://github-stats-extended.vercel.app/api?username=Eng-Mohamed-abdirahman&show_icons=true&theme=github_dark&hide_border=true&count_private=true&include_all_commits=true&show=prs_merged,prs_merged_percentage,reviews" alt="GitHub stats" />
 <img height="180" src="https://github-stats-extended.vercel.app/api/top-langs/?username=Eng-Mohamed-abdirahman&layout=compact&langs_count=8&theme=github_dark&hide_border=true" alt="Top languages" />
 
-### 🔥 Contribution Streak
+<!--### 🔥 Contribution Streak
 
-<img src="https://streak-stats.demolab.com?user=Eng-Mohamed-abdirahman&hide_border=true&theme=github-dark-blue" alt="GitHub streak" />
+<img src="https://streak-stats.demolab.com?user=Eng-Mohamed-abdirahman&hide_border=true&theme=github-dark-blue" alt="GitHub streak" /> 
 
 ### 🧾 Profile Summary
 
@@ -81,13 +81,13 @@ I'm a **Full-stack Software Engineer & AI Engineer** based in **Borama, Somalila
 
 <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Eng-Mohamed-abdirahman&theme=github_dark" alt="Repos per language" />
 <img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Eng-Mohamed-abdirahman&theme=github_dark" alt="Most commit language" />
-<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Eng-Mohamed-abdirahman&theme=github_dark&utcOffset=3" alt="Productive time" />
+<img height="170" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=Eng-Mohamed-abdirahman&theme=github_dark&utcOffset=3" alt="Productive time" />-->
 
-### 🟦 Contribution Graph
+<!--### 🟦 Contribution Graph
 
 <img width="100%" src="https://ghchart.rshah.org/2F81F7/Eng-Mohamed-abdirahman" alt="Contribution chart" />
 
-</div>
+</div>-->
 
 ---
 
